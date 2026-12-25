@@ -1,0 +1,146 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "implementation": "CPython",
+    "os": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cryptography": "50.0.1",
+    "coincurve": "21.0.0",
+    "nacl": "1.6.2",
+    "ecdsa": "0.19.2",
+    "openssl": "OpenSSL 4.0.2 25 Aug 2026"
+  },
+  "rows": [
+    {
+      "algorithm": "BSGS",
+      "bits": 16,
+      "order": 62137,
+      "trials": 6,
+      "ops_mean": 347.3333333333333,
+      "seconds_mean": 0.0005496068333741277,
+      "ops_over_sqrt_n": 1.394912985274431
+    },
+    {
+      "algorithm": "BSGS",
+      "bits": 20,
+      "order": 824647,
+      "trials": 6,
+      "ops_mean": 1535.3333333333333,
+      "seconds_mean": 0.0023383145000176833,
+      "ops_over_sqrt_n": 1.6908957415565344
+    },
+    {
+      "algorithm": "BSGS",
+      "bits": 24,
+      "order": 10584127,
+      "trials": 6,
+      "ops_mean": 4738.166666666667,
+      "seconds_mean": 0.008030260166833614,
+      "ops_over_sqrt_n": 1.4565529255046625
+    },
+    {
+      "algorithm": "BSGS",
+      "bits": 28,
+      "order": 141699391,
+      "trials": 6,
+      "ops_mean": 16582.0,
+      "seconds_mean": 0.03907031866674515,
+      "ops_over_sqrt_n": 1.3930941779383348
+    },
+    {
+      "algorithm": "BSGS",
+      "bits": 32,
+      "order": 2921083423,
+      "trials": 6,
+      "ops_mean": 73554.66666666667,
+      "seconds_mean": 0.19844209149990397,
+      "ops_over_sqrt_n": 1.3609389358644637
+    },
+    {
+      "algorithm": "BSGS",
+      "bits": 36,
+      "order": 58443859393,
+      "trials": 3,
+      "ops_mean": 326265.3333333333,
+      "seconds_mean": 1.110751182999896,
+      "ops_over_sqrt_n": 1.3495924870355585
+    },
+    {
+      "algorithm": "rho de Pollard",
+      "bits": 16,
+      "order": 62137,
+      "trials": 6,
+      "ops_mean": 649.5,
+      "seconds_mean": 0.0014400575000005726,
+      "ops_over_sqrt_n": 2.608433734939759
+    },
+    {
+      "algorithm": "rho de Pollard",
+      "bits": 20,
+      "order": 824647,
+      "trials": 6,
+      "ops_mean": 1728.0,
+      "seconds_mean": 0.0035285688334170118,
+      "ops_over_sqrt_n": 1.9030837004405285
+    },
+    {
+      "algorithm": "rho de Pollard",
+      "bits": 24,
+      "order": 10584127,
+      "trials": 6,
+      "ops_mean": 16734.0,
+      "seconds_mean": 0.03034252150003643,
+      "ops_over_sqrt_n": 5.1441746080541035
+    },
+    {
+      "algorithm": "rho de Pollard",
+      "bits": 28,
+      "order": 141699391,
+      "trials": 6,
+      "ops_mean": 35533.5,
+      "seconds_mean": 0.06951815266666017,
+      "ops_over_sqrt_n": 2.9852558178610433
+    },
+    {
+      "algorithm": "rho de Pollard",
+      "bits": 32,
+      "order": 2921083423,
+      "trials": 6,
+      "ops_mean": 173912.5,
+      "seconds_mean": 0.5369160701667018,
+      "ops_over_sqrt_n": 3.2178011730530836
+    },
+    {
+      "algorithm": "rho de Pollard",
+      "bits": 36,
+      "order": 58443859393,
+      "trials": 3,
+      "ops_mean": 1268731.0,
+      "seconds_mean": 4.2643997363334165,
+      "ops_over_sqrt_n": 5.248089976877035
+    },
+    {
+      "algorithm": "rho de Pollard",
+      "bits": 40,
+      "order": 703519217983,
+      "trials": 3,
+      "ops_mean": 2165539.0,
+      "seconds_mean": 7.996604087666735,
+      "ops_over_sqrt_n": 2.581833897658448
+    },
+    {
+      "algorithm": "rho de Pollard",
+      "bits": 44,
+      "order": 16739706468229,
+      "trials": 2,
+      "ops_mean": 12009546.0,
+      "seconds_mean": 49.48080520399981,
+      "ops_over_sqrt_n": 2.9353016484749297
+    }
+  ],
+  "rho_fit_slope": 0.552272131370828,
+  "rho_fit_intercept": -18.649669559413184,
+  "us_per_group_op": 2.7862534597986603,
+  "extrapolated_seconds_256": 8.83104799833939e+36,
+  "extrapolated_years_256": 2.798390244612832e+29
+}

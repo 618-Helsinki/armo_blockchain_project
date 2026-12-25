@@ -1,0 +1,108 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "implementation": "CPython",
+    "os": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cryptography": "50.0.1",
+    "coincurve": "21.0.0",
+    "nacl": "1.6.2",
+    "ecdsa": "0.19.2",
+    "openssl": "OpenSSL 4.0.2 25 Aug 2026"
+  },
+  "validation": [
+    {
+      "mix": "ECDSA",
+      "backend": "scratch",
+      "transactions": 200,
+      "block_bytes": 38376,
+      "validation_s": 0.5013881389998005,
+      "without_signatures_s": 0.00222080300000016,
+      "tx_per_s": 398.89256335216095,
+      "signature_share": 0.9955706909931489
+    },
+    {
+      "mix": "ECDSA",
+      "backend": "reference",
+      "transactions": 200,
+      "block_bytes": 38376,
+      "validation_s": 0.012245009000025675,
+      "without_signatures_s": 0.0021621600001253682,
+      "tx_per_s": 16333.185218531129,
+      "signature_share": 0.8234252012292653
+    },
+    {
+      "mix": "Ed25519",
+      "backend": "scratch",
+      "transactions": 200,
+      "block_bytes": 36576,
+      "validation_s": 0.462418856000113,
+      "without_signatures_s": 0.002119564999702561,
+      "tx_per_s": 432.5083144964814,
+      "signature_share": 0.9954163525725646
+    },
+    {
+      "mix": "Ed25519",
+      "backend": "reference",
+      "transactions": 200,
+      "block_bytes": 36576,
+      "validation_s": 0.015347854000083316,
+      "without_signatures_s": 0.00209229999973104,
+      "tx_per_s": 13031.137773327417,
+      "signature_share": 0.8636747522018595
+    },
+    {
+      "mix": "mixte 50/50",
+      "backend": "scratch",
+      "transactions": 200,
+      "block_bytes": 37476,
+      "validation_s": 0.47458238400031405,
+      "without_signatures_s": 0.0021785159997307346,
+      "tx_per_s": 421.42314325739414,
+      "signature_share": 0.9954096146987848
+    },
+    {
+      "mix": "mixte 50/50",
+      "backend": "reference",
+      "transactions": 200,
+      "block_bytes": 37476,
+      "validation_s": 0.014073110000026645,
+      "without_signatures_s": 0.0021747470000264,
+      "tx_per_s": 14211.499803499108,
+      "signature_share": 0.8454679171823227
+    }
+  ],
+  "pow": {
+    "hash_rate_per_s": 1225278.4076069656,
+    "difficulties": [
+      {
+        "difficulty_bits": 8,
+        "expected_attempts": 256,
+        "mean_attempts": 244.83333333333334,
+        "mean_seconds": 0.00023440060005365618,
+        "trials": 30
+      },
+      {
+        "difficulty_bits": 12,
+        "expected_attempts": 4096,
+        "mean_attempts": 4843.433333333333,
+        "mean_seconds": 0.004651600199986205,
+        "trials": 30
+      },
+      {
+        "difficulty_bits": 16,
+        "expected_attempts": 65536,
+        "mean_attempts": 58847.0,
+        "mean_seconds": 0.057820192839972154,
+        "trials": 25
+      },
+      {
+        "difficulty_bits": 18,
+        "expected_attempts": 262144,
+        "mean_attempts": 307300.0,
+        "mean_seconds": 0.33883773129991823,
+        "trials": 10
+      }
+    ]
+  }
+}

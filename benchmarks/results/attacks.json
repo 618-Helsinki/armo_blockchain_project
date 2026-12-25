@@ -1,0 +1,187 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "implementation": "CPython",
+    "os": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cryptography": "50.0.1",
+    "coincurve": "21.0.0",
+    "nacl": "1.6.2",
+    "ecdsa": "0.19.2",
+    "openssl": "OpenSSL 4.0.2 25 Aug 2026"
+  },
+  "timing": {
+    "rows": [
+      {
+        "weight": 16,
+        "double_and_add_ms": 0.8809675000520656,
+        "ladder_ms": 2.6177475001532002
+      },
+      {
+        "weight": 32,
+        "double_and_add_ms": 0.9613944996544888,
+        "ladder_ms": 2.639644999817392
+      },
+      {
+        "weight": 48,
+        "double_and_add_ms": 1.0371254998062795,
+        "ladder_ms": 2.6424509999287693
+      },
+      {
+        "weight": 64,
+        "double_and_add_ms": 1.1147889999847393,
+        "ladder_ms": 2.617369499830602
+      },
+      {
+        "weight": 80,
+        "double_and_add_ms": 1.195712500020818,
+        "ladder_ms": 2.637721499922918
+      },
+      {
+        "weight": 96,
+        "double_and_add_ms": 1.2727640000775864,
+        "ladder_ms": 2.639445500108195
+      },
+      {
+        "weight": 112,
+        "double_and_add_ms": 1.3452374998905725,
+        "ladder_ms": 2.620317500031888
+      },
+      {
+        "weight": 128,
+        "double_and_add_ms": 1.426124499857906,
+        "ladder_ms": 2.6215010000214534
+      },
+      {
+        "weight": 144,
+        "double_and_add_ms": 1.4926445001037791,
+        "ladder_ms": 2.6259310000114056
+      },
+      {
+        "weight": 160,
+        "double_and_add_ms": 1.5719774999070069,
+        "ladder_ms": 2.631326500022624
+      },
+      {
+        "weight": 176,
+        "double_and_add_ms": 1.6521064997050416,
+        "ladder_ms": 2.6328044998535916
+      },
+      {
+        "weight": 192,
+        "double_and_add_ms": 1.7218264997609367,
+        "ladder_ms": 2.624258999958329
+      },
+      {
+        "weight": 208,
+        "double_and_add_ms": 1.798585499955152,
+        "ladder_ms": 2.6256270002704696
+      },
+      {
+        "weight": 224,
+        "double_and_add_ms": 1.8692484998155123,
+        "ladder_ms": 2.624224999863145
+      },
+      {
+        "weight": 240,
+        "double_and_add_ms": 1.9468309999410849,
+        "ladder_ms": 2.6277590000063356
+      }
+    ],
+    "slope_double_and_add_us_per_bit": 4.745230914947131,
+    "slope_ladder_us_per_bit": -0.02329843726199345
+  },
+  "lattice": [
+    {
+      "zero_msb": 128,
+      "signatures": 2,
+      "trials": 10,
+      "success": 3,
+      "seconds_avg": 0.007157876900100746
+    },
+    {
+      "zero_msb": 128,
+      "signatures": 3,
+      "trials": 10,
+      "success": 10,
+      "seconds_avg": 0.024860862900004575
+    },
+    {
+      "zero_msb": 128,
+      "signatures": 4,
+      "trials": 10,
+      "success": 10,
+      "seconds_avg": 0.06848062920003031
+    },
+    {
+      "zero_msb": 64,
+      "signatures": 4,
+      "trials": 10,
+      "success": 1,
+      "seconds_avg": 0.07300152539992269
+    },
+    {
+      "zero_msb": 64,
+      "signatures": 5,
+      "trials": 10,
+      "success": 10,
+      "seconds_avg": 0.1642997887999627
+    },
+    {
+      "zero_msb": 64,
+      "signatures": 6,
+      "trials": 10,
+      "success": 10,
+      "seconds_avg": 0.3301467084000251
+    },
+    {
+      "zero_msb": 32,
+      "signatures": 8,
+      "trials": 10,
+      "success": 0,
+      "seconds_avg": 1.1451560594999137
+    },
+    {
+      "zero_msb": 32,
+      "signatures": 9,
+      "trials": 10,
+      "success": 10,
+      "seconds_avg": 1.9598312355999952
+    },
+    {
+      "zero_msb": 32,
+      "signatures": 10,
+      "trials": 10,
+      "success": 10,
+      "seconds_avg": 2.984204454500059
+    },
+    {
+      "zero_msb": 32,
+      "signatures": 11,
+      "trials": 10,
+      "success": 10,
+      "seconds_avg": 4.618023992300005
+    },
+    {
+      "zero_msb": 16,
+      "signatures": 16,
+      "trials": 3,
+      "success": 0,
+      "seconds_avg": 22.705644497333196
+    },
+    {
+      "zero_msb": 16,
+      "signatures": 17,
+      "trials": 3,
+      "success": 0,
+      "seconds_avg": 29.320899925333226
+    },
+    {
+      "zero_msb": 16,
+      "signatures": 18,
+      "trials": 3,
+      "success": 3,
+      "seconds_avg": 36.32208781333338
+    }
+  ]
+}

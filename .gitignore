@@ -1,1 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+benchmarks/results/log_*.txt
+benchmarks/results/ALL_DONE
 tests/
+docs/

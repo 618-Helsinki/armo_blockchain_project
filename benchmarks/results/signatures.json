@@ -1,0 +1,339 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "implementation": "CPython",
+    "os": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cryptography": "50.0.1",
+    "coincurve": "21.0.0",
+    "nacl": "1.6.2",
+    "ecdsa": "0.19.2",
+    "openssl": "OpenSSL 4.0.2 25 Aug 2026"
+  },
+  "implementations": [
+    {
+      "scheme": "ecdsa-secp256k1",
+      "implementation": "from scratch (Python)",
+      "keygen": {
+        "median_us": 692.8945,
+        "q1_us": 659.68225,
+        "q3_us": 733.211,
+        "mean_us": 727.1465266666667,
+        "n": 300
+      },
+      "sign": {
+        "median_us": 677.0315,
+        "q1_us": 666.15975,
+        "q3_us": 705.10175,
+        "mean_us": 727.68638,
+        "n": 300
+      },
+      "verify": {
+        "median_us": 2298.6945,
+        "q1_us": 2270.74525,
+        "q3_us": 2344.185,
+        "mean_us": 2398.5799300000003,
+        "n": 300
+      }
+    },
+    {
+      "scheme": "ed25519",
+      "implementation": "from scratch (Python)",
+      "keygen": {
+        "median_us": 615.5944999999999,
+        "q1_us": 583.59425,
+        "q3_us": 647.746,
+        "mean_us": 622.5149566666666,
+        "n": 300
+      },
+      "sign": {
+        "median_us": 555.6665,
+        "q1_us": 541.202,
+        "q3_us": 583.3567499999999,
+        "mean_us": 604.8140533333334,
+        "n": 300
+      },
+      "verify": {
+        "median_us": 2279.956,
+        "q1_us": 2255.33925,
+        "q3_us": 2338.77975,
+        "mean_us": 2385.75958,
+        "n": 300
+      }
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "implementation": "libsecp256k1 (coincurve)",
+      "keygen": {
+        "median_us": 39.866,
+        "q1_us": 39.574,
+        "q3_us": 41.971250000000005,
+        "mean_us": 43.66608479166666,
+        "n": 4800
+      },
+      "sign": {
+        "median_us": 29.461,
+        "q1_us": 29.258,
+        "q3_us": 31.175749999999997,
+        "mean_us": 32.900846875,
+        "n": 4800
+      },
+      "verify": {
+        "median_us": 41.3515,
+        "q1_us": 40.969,
+        "q3_us": 43.025,
+        "mean_us": 44.35978145833333,
+        "n": 4800
+      }
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "implementation": "OpenSSL (cryptography)",
+      "keygen": {
+        "median_us": 1076.9945,
+        "q1_us": 1062.2040000000002,
+        "q3_us": 1102.115,
+        "mean_us": 1134.7266862499998,
+        "n": 4800
+      },
+      "sign": {
+        "median_us": 373.4275,
+        "q1_us": 362.28575,
+        "q3_us": 383.53725,
+        "mean_us": 398.996285,
+        "n": 4800
+      },
+      "verify": {
+        "median_us": 400.294,
+        "q1_us": 389.55100000000004,
+        "q3_us": 412.10275,
+        "mean_us": 423.303414375,
+        "n": 4800
+      }
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "implementation": "python-ecdsa (Python pur)",
+      "keygen": {
+        "median_us": 514.8679999999999,
+        "q1_us": 491.518,
+        "q3_us": 543.42025,
+        "mean_us": 552.8016133333333,
+        "n": 300
+      },
+      "sign": {
+        "median_us": 524.447,
+        "q1_us": 509.19124999999997,
+        "q3_us": 567.7185,
+        "mean_us": 577.0407866666667,
+        "n": 300
+      },
+      "verify": {
+        "median_us": 2168.85,
+        "q1_us": 2140.842,
+        "q3_us": 2270.36,
+        "mean_us": 2396.9743966666665,
+        "n": 300
+      }
+    },
+    {
+      "scheme": "ed25519",
+      "implementation": "libsodium (PyNaCl)",
+      "keygen": {
+        "median_us": 21.678,
+        "q1_us": 21.41925,
+        "q3_us": 22.2905,
+        "mean_us": 24.61880125,
+        "n": 4800
+      },
+      "sign": {
+        "median_us": 22.365499999999997,
+        "q1_us": 22.112,
+        "q3_us": 23.13375,
+        "mean_us": 24.890885625,
+        "n": 4800
+      },
+      "verify": {
+        "median_us": 56.0995,
+        "q1_us": 55.331,
+        "q3_us": 59.36625,
+        "mean_us": 61.01771770833333,
+        "n": 4800
+      }
+    },
+    {
+      "scheme": "ed25519",
+      "implementation": "OpenSSL (cryptography)",
+      "keygen": {
+        "median_us": 74.27,
+        "q1_us": 73.224,
+        "q3_us": 78.4425,
+        "mean_us": 78.54611354166666,
+        "n": 4800
+      },
+      "sign": {
+        "median_us": 35.932500000000005,
+        "q1_us": 35.563250000000004,
+        "q3_us": 36.90075,
+        "mean_us": 38.487459791666666,
+        "n": 4800
+      },
+      "verify": {
+        "median_us": 118.238,
+        "q1_us": 115.76225,
+        "q3_us": 125.98,
+        "mean_us": 126.65778020833332,
+        "n": 4800
+      }
+    },
+    {
+      "scheme": "ed25519",
+      "implementation": "python-ecdsa (Python pur)",
+      "keygen": {
+        "median_us": 752.9965,
+        "q1_us": 730.8465000000001,
+        "q3_us": 781.4155,
+        "mean_us": 807.86467,
+        "n": 300
+      },
+      "sign": {
+        "median_us": 388.8185,
+        "q1_us": 375.33599999999996,
+        "q3_us": 402.41650000000004,
+        "mean_us": 394.1908966666667,
+        "n": 300
+      },
+      "verify": {
+        "median_us": 3928.04,
+        "q1_us": 3839.5915,
+        "q3_us": 4123.503250000001,
+        "mean_us": 4212.30602,
+        "n": 300
+      }
+    }
+  ],
+  "sizes": {
+    "ecdsa-secp256k1": {
+      "secret_key": 32,
+      "public_key_compressed": 33,
+      "public_key_uncompressed": 65,
+      "signature_raw": 64,
+      "signature_der_min": 69,
+      "signature_der_max": 71,
+      "signature_der_mean": 70.51,
+      "transaction": 191
+    },
+    "ed25519": {
+      "secret_key": 32,
+      "public_key": 32,
+      "signature": 64,
+      "transaction": 182
+    }
+  },
+  "ablation": {
+    "secp256k1": {
+      "affine (double-and-add)": {
+        "median_us": 12477.5965,
+        "q1_us": 12336.95625,
+        "q3_us": 12622.62225,
+        "mean_us": 12524.674166666666,
+        "n": 24
+      },
+      "jacobien (double-and-add)": {
+        "median_us": 1457.49,
+        "q1_us": 1442.18975,
+        "q3_us": 1483.73125,
+        "mean_us": 1465.2159270833333,
+        "n": 96
+      },
+      "jacobien (échelle de Montgomery)": {
+        "median_us": 2744.7264999999998,
+        "q1_us": 2724.2327499999997,
+        "q3_us": 2765.72825,
+        "mean_us": 2764.4350833333333,
+        "n": 96
+      },
+      "jacobien + table des 2^i·G": {
+        "median_us": 669.633,
+        "q1_us": 656.68375,
+        "q3_us": 681.3867500000001,
+        "mean_us": 670.836625,
+        "n": 96
+      },
+      "vérif. : u1·G + u2·Q séparés": {
+        "median_us": 2234.4065,
+        "q1_us": 2214.03925,
+        "q3_us": 2257.56525,
+        "mean_us": 2254.1721875,
+        "n": 96
+      },
+      "vérif. : astuce de Shamir": {
+        "median_us": 1886.0345,
+        "q1_us": 1864.8215,
+        "q3_us": 1912.9520000000002,
+        "mean_us": 1930.4855208333336,
+        "n": 96
+      }
+    },
+    "ed25519": {
+      "étendu (double-and-add)": {
+        "median_us": 1498.9070000000002,
+        "q1_us": 1476.5652499999999,
+        "q3_us": 1518.9812500000003,
+        "mean_us": 1503.8115729166666,
+        "n": 96
+      },
+      "étendu (échelle de Montgomery)": {
+        "median_us": 2211.322,
+        "q1_us": 2194.8075,
+        "q3_us": 2231.24975,
+        "mean_us": 2255.3594895833335,
+        "n": 96
+      },
+      "étendu + table des 2^i·B": {
+        "median_us": 560.4045,
+        "q1_us": 543.6095,
+        "q3_us": 569.60825,
+        "mean_us": 590.58315625,
+        "n": 96
+      },
+      "vérif. : [S]B et [k]A séparés": {
+        "median_us": 2113.2844999999998,
+        "q1_us": 2097.99375,
+        "q3_us": 2132.1752500000002,
+        "mean_us": 2124.001041666667,
+        "n": 96
+      },
+      "vérif. : astuce de Shamir": {
+        "median_us": 1600.2475,
+        "q1_us": 1582.7372500000001,
+        "q3_us": 1616.31875,
+        "mean_us": 1602.2880312500001,
+        "n": 96
+      }
+    },
+    "corps F_p (secp256k1)": {
+      "multiplication + réduction": {
+        "median_us": 0.457,
+        "q1_us": 0.453,
+        "q3_us": 0.462,
+        "mean_us": 0.480372375,
+        "n": 24000
+      },
+      "inverse (Euclide étendu)": {
+        "median_us": 24.688499999999998,
+        "q1_us": 24.413,
+        "q3_us": 25.061,
+        "mean_us": 25.76374583333333,
+        "n": 2400
+      },
+      "inverse (Fermat, square-and-multiply)": {
+        "median_us": 197.315,
+        "q1_us": 195.76600000000002,
+        "q3_us": 212.18925,
+        "mean_us": 203.12043125,
+        "n": 480
+      }
+    }
+  }
+}
