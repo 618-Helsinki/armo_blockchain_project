@@ -1,0 +1,10 @@
+# Le paquet ecchain n'a aucune dépendance.
+# Bibliothèques de référence (comparaisons et tests d'interopérabilité) :
+coincurve>=20
+cryptography>=42
+pynacl>=1.5
+ecdsa>=0.19
+# Tests et figures :
+pytest>=8
+pytest-cov>=5
+matplotlib>=3.8
