@@ -5,5 +5,4 @@ __pycache__/
 htmlcov/
 benchmarks/results/log_*.txt
 benchmarks/results/ALL_DONE
-tests/
 docs/
